@@ -145,3 +145,17 @@ Vercel:
 5. Deploy.
 6. Add the Vercel URL to backend `ALLOWED_ORIGINS`.
 7. Redeploy the backend and run the smoke tests above.
+
+Portfolio release values:
+
+```text
+Vercel frontend: https://handflow-rho.vercel.app
+Render backend: https://handflow-37xt.onrender.com
+NEXT_PUBLIC_API_URL=https://handflow-37xt.onrender.com
+NEXT_PUBLIC_WS_URL=wss://handflow-37xt.onrender.com/ws/translate
+```
+
+If Vercel shows a 404 after deploy, first verify the project dashboard's
+Root Directory is exactly `frontend`. The root `vercel.json` also contains
+a monorepo fallback build command for repo-root deployments, but the
+preferred Vercel project setting remains Root Directory `frontend`.
