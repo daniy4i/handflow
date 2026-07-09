@@ -1,0 +1,232 @@
+name: CI
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main]
+
+jobs:
+  backend:
+    name: Backend tests
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: backend/requirements.txt
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Create mock model artifacts for tests
+        # handflow_asl.pth is deliberately un-ignored in .gitignore (see the
+        # !backend/model/handflow_asl.pth rule) and scaler.pkl/label_encoder.pkl
+        # aren't ignored either -- meaning all three are meant to be committed
+        # eventually. Only generate mocks when the real files are absent from
+        # the checkout, so this step never silently overwrites a real trained
+        # model with random weights once one is committed.
+        run: |
+          mkdir -p model
+          if [ -f model/handflow_asl.pth ] && [ -f model/scaler.pkl ] && [ -f model/label_encoder.pkl ]; then
+            echo "Real model artifacts found in checkout -- skipping mocks."
+          else
+            python -c "
+          import pickle
+          import numpy as np
+          from sklearn.preprocessing import LabelEncoder, StandardScaler
+          from model.handflow_net import HandFlowNet
+
+          # Must match the real trained model's classes exactly: 26 letters
+          # plus 'del'/'space'. 'nothing' is deliberately excluded -- the
+          # real training pipeline (model/train.py) drops it for having too
+          # few usable rows, so a mock encoder that included it would let
+          # CI silently diverge from what's actually deployed.
+          le = LabelEncoder()
+          le.fit(list('ABCDEFGHIJKLMNOPQRSTUVWXYZ') + ['del', 'space'])
+          with open('model/label_encoder.pkl', 'wb') as f:
+              pickle.dump(le, f)
+
+          sc = StandardScaler()
+          sc.fit(np.random.randn(100, 63).astype(np.float32))
+          with open('model/scaler.pkl', 'wb') as f:
+              pickle.dump(sc, f)
+
+          # A real (randomly-initialized) checkpoint, not a skipped one --
+          # HandFlowPredictor.__init__ catches load failures and falls back
+          # to a 'model not loaded' state, but several tests (test_predictor.py)
+          # reach into predictor.inference.model directly, so inference must
+          # actually load rather than merely be tolerated as absent.
+          net = HandFlowNet(num_classes=len(le.classes_), labels=list(le.classes_))
+          net.save('model/handflow_asl.pth')
+
+          print(f'Mock artifacts created: {len(le.classes_)} classes, checkpoint saved')
+          "
+          fi
+
+      - name: Run tests
+        env:
+          GROQ_API_KEY: "test-key"
+          ALLOWED_ORIGINS: "http://localhost:3000"
+        run: |
+          PYTHONPYCACHEPREFIX=/tmp python -m pytest -q --tb=short
+
+  frontend:
+    name: Frontend tests
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: TypeScript check
+        run: npx tsc --noEmit
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Unit tests
+        run: npm test
+
+      - name: Build check
+        env:
+          NEXT_PUBLIC_WS_URL: "ws://localhost:8000/ws/translate"
+          NEXT_PUBLIC_API_URL: "http://localhost:8000"
+        run: npm run build
+
+  e2e:
+    name: E2E tests (WebSocket path)
+    runs-on: ubuntu-latest
+    # Gated behind the cheaper/faster jobs: no point spending minutes on a
+    # full browser + two-server E2E run if a typecheck/lint/unit test would
+    # already have caught the problem.
+    needs: [backend, frontend]
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: backend/requirements.txt
+
+      - name: Install backend dependencies
+        working-directory: backend
+        # A venv (not a plain global pip install, unlike the "backend" job
+        # above) because playwright.config.ts's webServer command invokes
+        # venv/bin/uvicorn directly, matching this repo's local dev
+        # convention (see run.sh) -- keeping that one config command
+        # correct for both CI and every local dev's machine.
+        run: |
+          python -m venv venv
+          venv/bin/pip install -r requirements.txt
+
+      - name: Create mock model artifacts for tests
+        working-directory: backend
+        # Same rationale as the "backend" job's identical step -- only
+        # generate mocks when the real, committed artifacts are absent.
+        run: |
+          mkdir -p model
+          if [ -f model/handflow_asl.pth ] && [ -f model/scaler.pkl ] && [ -f model/label_encoder.pkl ]; then
+            echo "Real model artifacts found in checkout -- skipping mocks."
+          else
+            venv/bin/python -c "
+          import pickle
+          import numpy as np
+          from sklearn.preprocessing import LabelEncoder, StandardScaler
+          from model.handflow_net import HandFlowNet
+
+          le = LabelEncoder()
+          le.fit(list('ABCDEFGHIJKLMNOPQRSTUVWXYZ') + ['del', 'space'])
+          with open('model/label_encoder.pkl', 'wb') as f:
+              pickle.dump(le, f)
+
+          sc = StandardScaler()
+          sc.fit(np.random.randn(100, 63).astype(np.float32))
+          with open('model/scaler.pkl', 'wb') as f:
+              pickle.dump(sc, f)
+
+          net = HandFlowNet(num_classes=len(le.classes_), labels=list(le.classes_))
+          net.save('model/handflow_asl.pth')
+
+          print(f'Mock artifacts created: {len(le.classes_)} classes, checkpoint saved')
+          "
+          fi
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Install frontend dependencies
+        working-directory: frontend
+        run: npm ci
+
+      - name: Install Playwright Chromium
+        working-directory: frontend
+        run: npx playwright install --with-deps chromium
+
+      - name: Run E2E tests
+        working-directory: frontend
+        env:
+          GROQ_API_KEY: "test-key"
+          ALLOWED_ORIGINS: "http://localhost:3000"
+          NEXT_PUBLIC_WS_URL: "ws://localhost:8000/ws/translate"
+          NEXT_PUBLIC_API_URL: "http://localhost:8000"
+        # Headless, deliberately -- the WS-continuity assertion is skipped
+        # here by design (not verifiable headless; see the file header of
+        # e2e/translate-websocket.spec.ts), while the connection/message-
+        # format assertion still runs for real and fails loudly on a
+        # genuine regression.
+        run: npm run test:e2e
+
+      - name: Upload Playwright report on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-report
+          path: frontend/playwright-report/
+          retention-days: 7
+
+  extension:
+    name: Extension typecheck
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: extension
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+          cache-dependency-path: extension/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: TypeScript check
+        run: npm run typecheck

@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "comment": "Class order is load-bearing: YOLO label files store the class INDEX, and Label Studio's export order must match this list exactly. Never reorder existing entries; only append. See LABELING.md.",
+  "classes": [
+    "hello",
+    "thank_you",
+    "i_love_you",
+    "stop",
+    "good",
+    "okay"
+  ]
+}

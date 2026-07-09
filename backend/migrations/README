@@ -1,0 +1,84 @@
+Database migrations for HANDFLOW's backend, managed with Alembic.
+
+env.py reads DATABASE_URL from the same place main.py does (backend/.env
+or the real environment) — there's no separate connection string to keep
+in sync in alembic.ini.
+
+Common commands (run from backend/):
+
+    alembic upgrade head              # apply all pending migrations
+    alembic revision --autogenerate -m "add X column"
+    alembic downgrade -1              # roll back one migration
+    alembic current                   # show the currently applied revision
+    alembic history                   # list all migrations
+
+0001_initial_schema.py is the baseline. 0002_session_metadata.py adds
+session metadata used by the product history/details UI:
+
+    mode_used
+    average_confidence
+
+Any future change to a model in backend/models/ should get a corresponding migration via
+`alembic revision --autogenerate`, then a manual review of the generated
+file before committing it (autogenerate is a good first draft, not
+guaranteed correct for every change, e.g. renames it can't distinguish
+from a drop+add).
+
+Since this task, main.py's lifespan runs `alembic upgrade head`
+automatically on every startup (off-thread, via `asyncio.to_thread`, since
+Alembic's command API is sync and migrations/env.py does its own
+`asyncio.run()` internally — calling it directly from the already-running
+lifespan event loop would raise "asyncio.run() cannot be called from a
+running event loop"). A failure here (no DATABASE_URL yet, DB temporarily
+unreachable) is logged as a warning, not fatal — the app still starts, the
+same as any other DB-unavailable condition (see database.py:init_db).
+
+`database.py:init_db()` still calls `Base.metadata.create_all()` right
+after, as a fallback for a fresh local database and for the in-memory
+SQLite tests use (which never run Alembic at all, and get their own
+`create_all()` directly in tests/conftest.py — main.py's lifespan doesn't
+run under a plain `TestClient(app)` used outside a `with` block). Because
+create_all() defaults to checkfirst=True, this is a no-op for any table
+Alembic already created above — it does not apply incremental schema
+changes to an existing table. Once a table exists, evolving its schema
+goes through Alembic, not create_all.
+
+**If a database already has tables from create_all() with no
+alembic_version table** — true for any database that was ever started
+under this app's code from before this task, since automatic migrations
+didn't exist yet — the automatic `alembic upgrade head` above will fail
+with `DuplicateTableError` at every startup (logged as a warning, app
+still runs, but migrations silently never apply). Alembic doesn't know
+create_all already built the schema, since create_all doesn't write to
+Alembic's version-tracking table. Verified by hand against a real
+Postgres container. Fix once, per database:
+
+    alembic stamp head    # marks the DB as already at this revision,
+                           # without re-running any SQL
+
+Then `alembic upgrade head` (automatic on the next startup, or run by
+hand) works normally for every migration after that. To avoid this
+entirely for a brand-new database, nothing extra is needed — the
+automatic upgrade on first boot handles it.
+
+Local setup checklist for session persistence:
+
+1. Start Postgres and set DATABASE_URL in backend/.env, for example:
+
+       DATABASE_URL=postgresql+asyncpg://handflow:handflow_dev@localhost:5432/handflow
+
+2. From backend/, apply migrations:
+
+       alembic upgrade head
+
+3. Start the API:
+
+       ./run.sh
+
+4. Confirm sessions are available:
+
+       curl http://localhost:8000/health
+
+   `database_available` should be true. If it is false, the translator can
+   still run, but save/history/detail/delete endpoints will return 503
+   instead of crashing the app.

@@ -1,0 +1,19 @@
+services:
+  backend:
+    build: ./backend
+    ports: ["8000:8000"]
+    env_file: ./backend/.env
+    environment:
+      DATABASE_URL: postgresql+asyncpg://handflow:handflow_dev@postgres:5432/handflow
+      ALLOWED_ORIGINS: http://localhost:3000
+    depends_on: [postgres]
+  postgres:
+    image: postgres:15-alpine
+    ports: ["5432:5432"]
+    environment:
+      POSTGRES_DB: handflow
+      POSTGRES_USER: handflow
+      POSTGRES_PASSWORD: handflow_dev
+    volumes: [postgres_data:/var/lib/postgresql/data]
+volumes:
+  postgres_data:

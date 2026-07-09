@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+data/raw/
+*.pyc
+.env
+.git
+ml/detr_gesture/data/
+ml/detr_gesture/runs/
+ml/detr_gesture/checkpoints/
+ml/detr_gesture/exports/

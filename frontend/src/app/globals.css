@@ -1,0 +1,465 @@
+@import "tailwindcss";
+
+:root {
+  --background: #090909;
+  --foreground: #ffffff;
+  --handflow-canvas: #090909;
+  --handflow-surface-1: #141414;
+  --handflow-surface-2: #1c1c1c;
+  --handflow-hairline: #262626;
+  --handflow-hairline-soft: #1a1a1a;
+  --handflow-muted: #999999;
+  --handflow-blue: #0099ff;
+  --handflow-magenta: #d44df0;
+  --handflow-violet: #6a4cf5;
+  --handflow-orange: #ff7a3d;
+  --handflow-coral: #ff5577;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Inter, Arial, Helvetica, sans-serif;
+  font-feature-settings: "cv11";
+}
+
+.handflow-artboard {
+  background:
+    radial-gradient(circle at 18% 16%, rgba(0, 153, 255, 0.12), transparent 25%),
+    radial-gradient(circle at 86% 18%, rgba(212, 77, 240, 0.12), transparent 26%),
+    var(--handflow-canvas);
+}
+
+.handflow-display {
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 0.92;
+}
+
+.handflow-pill {
+  border-radius: 9999px;
+}
+
+.handflow-surface {
+  border: 1px solid var(--handflow-hairline);
+  background: color-mix(in srgb, var(--handflow-surface-1) 92%, transparent);
+}
+
+.handflow-surface-strong {
+  border: 1px solid var(--handflow-hairline);
+  background: var(--handflow-surface-2);
+}
+
+.handflow-gradient-violet {
+  background:
+    radial-gradient(circle at 18% 10%, rgba(255, 255, 255, 0.35), transparent 22%),
+    radial-gradient(circle at 70% 30%, rgba(255, 122, 61, 0.78), transparent 34%),
+    linear-gradient(135deg, var(--handflow-magenta), var(--handflow-violet));
+}
+
+.handflow-gradient-orange {
+  background:
+    radial-gradient(circle at 78% 22%, rgba(255, 255, 255, 0.32), transparent 20%),
+    linear-gradient(135deg, var(--handflow-orange), var(--handflow-coral) 54%, var(--handflow-violet));
+}
+
+.handflow-gradient-blue {
+  background:
+    radial-gradient(circle at 28% 28%, rgba(255, 255, 255, 0.26), transparent 20%),
+    linear-gradient(135deg, #0099ff, #6a4cf5 58%, #d44df0);
+}
+
+@keyframes letter-scale-in {
+  0% {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.letter-scale-in {
+  animation: letter-scale-in 80ms ease-out;
+}
+
+@keyframes polish-fade-in {
+  0% {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.polish-fade-in {
+  animation: polish-fade-in 180ms ease-out;
+}
+
+@keyframes quick-phrase-pop {
+  0% {
+    transform: translateY(0) scale(1);
+  }
+
+  50% {
+    transform: translateY(-2px) scale(1.02);
+  }
+
+  100% {
+    transform: translateY(0) scale(1);
+  }
+}
+
+.quick-phrase-pop:active {
+  animation: quick-phrase-pop 180ms ease-out;
+}
+
+@keyframes word-fly-in {
+  0% {
+    opacity: 0;
+    transform: translateY(10px) scale(0.94);
+    filter: saturate(1.4);
+  }
+
+  65% {
+    opacity: 1;
+    transform: translateY(-2px) scale(1.02);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: saturate(1);
+  }
+}
+
+.word-fly-in {
+  animation: word-fly-in 260ms ease-out;
+}
+
+@keyframes word-chip-slide {
+  0% {
+    opacity: 0;
+    transform: translateX(18px) scale(0.92);
+  }
+
+  70% {
+    opacity: 1;
+    transform: translateX(-2px) scale(1.03);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+.word-chip-slide {
+  animation: word-chip-slide 280ms cubic-bezier(0.2, 0.9, 0.2, 1);
+}
+
+@keyframes handflow-auto-press {
+  0% {
+    transform: scale(1);
+  }
+
+  40% {
+    transform: scale(0.94);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+.handflow-auto-press {
+  animation: handflow-auto-press 400ms ease-in-out;
+}
+
+/* ===========================================================================
+   HANDFLOW — dossier / terminal product theme (scoped to .handflow-artboard)
+   ---------------------------------------------------------------------------
+   Replaces the earlier "Nintendo chrome" and "Liquid Console" experiments.
+   The product components are natively dark + blue, so this is a light
+   atmosphere layer, not a heavyweight reskin: a dark void, a constant
+   scanline texture, an accent-framed console shell, and terminal-teal mono
+   labels. Ties the live app to the /  (HANDFLOW LABS) dossier landing.
+   =========================================================================== */
+body:has(.handflow-artboard) {
+  background: #0c1219;
+}
+
+/* cool blue-gray base + blueprint dot-grid, matching the /  dossier landing */
+.handflow-artboard {
+  background-color: #101822 !important;
+  background-image:
+    radial-gradient(circle at 1px 1px, rgba(124, 196, 216, 0.11) 1px, transparent 1.7px),
+    linear-gradient(rgba(124, 196, 216, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(124, 196, 216, 0.04) 1px, transparent 1px),
+    radial-gradient(circle at 50% -6%, rgba(59, 130, 246, 0.1), transparent 40%) !important;
+  background-size: 30px 30px, 30px 30px, 30px 30px, 100% 100% !important;
+}
+
+/* constant scanline atmosphere over the whole product, at all times */
+.handflow-artboard::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  pointer-events: none;
+  background:
+    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.025) 0 1px, transparent 1px 3px),
+    repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.1) 0 1px, transparent 1px 4px);
+  mix-blend-mode: overlay;
+  opacity: 0.55;
+}
+
+/* console shell: accent-framed dark container */
+.handflow-artboard > div {
+  border: 1px solid #222833 !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.03),
+    0 0 0 1px rgba(59, 130, 246, 0.07),
+    0 30px 90px rgba(0, 0, 0, 0.5) !important;
+}
+
+/* header gets a faint accent underline, like a terminal status bar */
+.handflow-artboard header {
+  box-shadow: inset 0 -1px 0 rgba(59, 130, 246, 0.14);
+}
+.handflow-artboard header h1 {
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* console shell + all panels get crisp terminal corners */
+.handflow-artboard > div {
+  border-radius: 16px !important;
+}
+.handflow-artboard .handflow-surface,
+.handflow-artboard [class*="rounded-[30px]"],
+.handflow-artboard [class*="rounded-[24px]"],
+.handflow-artboard [class*="rounded-[22px]"],
+.handflow-artboard [class*="rounded-[20px]"],
+.handflow-artboard [class*="rounded-[18px]"],
+.handflow-artboard [class*="rounded-[16px]"],
+.handflow-artboard [class*="rounded-[14px]"] {
+  border-radius: 10px !important;
+}
+
+/* controls read as mono terminal keys (keeps each button's own color) */
+.handflow-artboard button,
+.handflow-artboard [role="button"],
+.handflow-artboard a[class*="rounded-full"] {
+  font-family: ui-monospace, "SF Mono", "SFMono-Regular", Menlo, Consolas, monospace !important;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-radius: 8px !important;
+}
+
+/* segment control (Live / Demo mode) as a terminal toggle */
+.handflow-artboard [role="group"],
+.handflow-artboard [role="group"] button {
+  border-radius: 8px !important;
+}
+
+/* mono labels take on terminal-cyan, like the dossier file codes */
+.handflow-artboard .font-mono {
+  color: #7cc4d8;
+  letter-spacing: 0.09em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .handflow-artboard::before {
+    opacity: 0.4;
+  }
+}
+
+/* ===========================================================================
+   HANDFLOW LABS — "classified dossier / lab terminal" microsite (/labs)
+   ---------------------------------------------------------------------------
+   Everything is namespaced under .labs-root and uses NO !important, so it is
+   fully independent of the .handflow-artboard chrome theme and the .mission-*
+   theme above. Self-contained: no external font/asset dependencies.
+   =========================================================================== */
+.labs-root {
+  --labs-void: #121822;
+  --labs-panel: #161d27;
+  --labs-panel-hi: #1a2230;
+  --labs-line: #2a3542;
+  --labs-label: #7cc4d8;
+  --labs-text: #e9edf1;
+  --labs-muted: #8b98a6;
+  /* per-act accent + background tint, overridden inline by HandFlowLabs */
+  --labs-accent: #3b82f6;
+  --labs-tint: #121822;
+
+  position: relative;
+  min-height: 100dvh;
+  overflow-x: hidden;
+  background-color: var(--labs-tint);
+  /* blueprint dot-grid atmosphere (dots at intersections + faint gridlines) */
+  background-image:
+    radial-gradient(circle at 1px 1px, rgba(124, 196, 216, 0.15) 1px, transparent 1.7px),
+    linear-gradient(rgba(124, 196, 216, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(124, 196, 216, 0.05) 1px, transparent 1px);
+  background-size: 30px 30px, 30px 30px, 30px 30px;
+  color: var(--labs-text);
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  transition: background-color 600ms ease;
+}
+
+.labs-mono {
+  font-family: ui-monospace, "SF Mono", "SFMono-Regular", Menlo, Consolas, monospace;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.labs-display {
+  font-family: "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  line-height: 0.98;
+}
+
+/* Constant global atmosphere: fine vertical scanlines + faint horizontal grid */
+.labs-scanlines {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  pointer-events: none;
+  background:
+    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.03) 0 1px, transparent 1px 3px),
+    repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.12) 0 1px, transparent 1px 4px);
+  mix-blend-mode: overlay;
+  opacity: 0.65;
+  animation: labs-scan-drift 8s linear infinite;
+}
+
+@keyframes labs-scan-drift {
+  from {
+    background-position: 0 0, 0 0;
+  }
+  to {
+    background-position: 0 0, 0 4px;
+  }
+}
+
+/* Header data-strip marquee */
+.labs-marquee-track {
+  display: inline-flex;
+  white-space: nowrap;
+  will-change: transform;
+  animation: labs-marquee 28s linear infinite;
+}
+
+@keyframes labs-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Boot progress bar: shimmering gradient sweep behind a width fill */
+.labs-boot-fill {
+  background: linear-gradient(90deg, #ff7a3d, #d44df0 38%, #3b82f6 74%, #22d3ee);
+  background-size: 220% 100%;
+  animation: labs-sweep 1.5s linear infinite;
+}
+
+@keyframes labs-sweep {
+  from {
+    background-position: 120% 0;
+  }
+  to {
+    background-position: -120% 0;
+  }
+}
+
+/* Diagonal-cut section flag */
+.labs-flag {
+  clip-path: polygon(0 0, 100% 0, calc(100% - 16px) 100%, 0 100%);
+}
+
+/* Card hover: faint diagonal topographic lines inside the accent fill */
+.labs-topo {
+  background-image: repeating-linear-gradient(
+    118deg,
+    rgba(255, 255, 255, 0.11) 0 1px,
+    transparent 1px 10px
+  );
+}
+
+/* Act entrance transition */
+.labs-act-enter {
+  animation: labs-fade-up 360ms cubic-bezier(0.2, 0.9, 0.2, 1);
+}
+
+@keyframes labs-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Landmark pin idle pulse + scanning highlight */
+.labs-pin-pulse {
+  animation: labs-pin-pulse 2.4s ease-in-out infinite;
+}
+
+@keyframes labs-pin-pulse {
+  0%,
+  100% {
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+/* Blueprint "pinned document" hazard tape */
+.labs-hazard {
+  background: repeating-linear-gradient(
+    45deg,
+    #e11d48 0 10px,
+    #0a0a0b 10px 20px
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .labs-root {
+    transition: none;
+  }
+  .labs-scanlines,
+  .labs-marquee-track,
+  .labs-boot-fill,
+  .labs-pin-pulse,
+  .labs-act-enter {
+    animation: none;
+  }
+}

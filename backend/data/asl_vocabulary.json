@@ -1,0 +1,2239 @@
+{
+  "admit": {
+    "synonyms": [
+      "confess",
+      "willing"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": false
+  },
+  "advice": {
+    "synonyms": [
+      "counsel",
+      "advise",
+      "advisor",
+      "consultant",
+      "counselor"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": false
+  },
+  "afraid": {
+    "synonyms": [
+      "scared",
+      "frightened",
+      "terrified",
+      "terrify"
+    ],
+    "category": "emotion",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "afternoon": {
+    "synonyms": [
+      "p.m."
+    ],
+    "category": "time",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "again": {
+    "synonyms": [
+      "repeat",
+      "encore",
+      "over"
+    ],
+    "category": "time",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "agree": {
+    "synonyms": [
+      "all in favor of",
+      "deal"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "allergy": {
+    "synonyms": [],
+    "category": "health",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "already": {
+    "synonyms": [
+      "done"
+    ],
+    "category": "time",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "always": {
+    "synonyms": [
+      "forever",
+      "constantly"
+    ],
+    "category": "time",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "angry": {
+    "synonyms": [
+      "mad",
+      "furious",
+      "upset",
+      "irritated",
+      "aggravated"
+    ],
+    "category": "emotion",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "answer": {
+    "synonyms": [
+      "respond",
+      "reply"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "app": {
+    "synonyms": [
+      "application",
+      "software"
+    ],
+    "category": "technology",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "ask": {
+    "synonyms": [
+      "question",
+      "request",
+      "inquire"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "baby": {
+    "synonyms": [
+      "infant"
+    ],
+    "category": "person",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "bad": {
+    "synonyms": [
+      "terrible",
+      "awful",
+      "negative"
+    ],
+    "category": "other",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "bathroom": {
+    "synonyms": [
+      "restroom",
+      "toilet",
+      "washroom"
+    ],
+    "category": "place",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "beautiful": {
+    "synonyms": [
+      "pretty",
+      "lovely",
+      "attractive"
+    ],
+    "category": "other",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "before": {
+    "synonyms": [
+      "past",
+      "ago",
+      "previous"
+    ],
+    "category": "time",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "big": {
+    "synonyms": [
+      "large",
+      "huge",
+      "enormous",
+      "giant"
+    ],
+    "category": "other",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "blind": {
+    "synonyms": [
+      "vision"
+    ],
+    "category": "health",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "bored": {
+    "synonyms": [
+      "uninterested"
+    ],
+    "category": "emotion",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "boy": {
+    "synonyms": [
+      "male",
+      "man",
+      "guy"
+    ],
+    "category": "person",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "brother": {
+    "synonyms": [],
+    "category": "family",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "buy": {
+    "synonyms": [
+      "purchase",
+      "pay",
+      "money"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "call": {
+    "synonyms": [
+      "phone",
+      "contact"
+    ],
+    "category": "technology",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "camera": {
+    "synonyms": [
+      "photo",
+      "picture"
+    ],
+    "category": "technology",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "can": {
+    "synonyms": [
+      "able",
+      "capable"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "change": {
+    "synonyms": [
+      "modify",
+      "adjust",
+      "alter"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "check": {
+    "synonyms": [
+      "verify",
+      "test"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "child": {
+    "synonyms": [
+      "kid"
+    ],
+    "category": "person",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "church": {
+    "synonyms": [
+      "temple",
+      "mosque"
+    ],
+    "category": "religion",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "city": {
+    "synonyms": [
+      "town"
+    ],
+    "category": "place",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "clean": {
+    "synonyms": [
+      "neat",
+      "tidy"
+    ],
+    "category": "other",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "close": {
+    "synonyms": [
+      "shut"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "cold": {
+    "synonyms": [
+      "cool",
+      "freeze"
+    ],
+    "category": "other",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "college": {
+    "synonyms": [
+      "university",
+      "campus"
+    ],
+    "category": "education",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "come": {
+    "synonyms": [
+      "arrive"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "computer": {
+    "synonyms": [
+      "laptop",
+      "device"
+    ],
+    "category": "technology",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "confused": {
+    "synonyms": [
+      "lost",
+      "puzzled"
+    ],
+    "category": "emotion",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "country": {
+    "synonyms": [
+      "nation"
+    ],
+    "category": "country",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "day": {
+    "synonyms": [],
+    "category": "time",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "deaf": {
+    "synonyms": [
+      "hearing impaired",
+      "hard of hearing",
+      "deaf community"
+    ],
+    "category": "health",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "decide": {
+    "synonyms": [
+      "choose",
+      "select",
+      "pick"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "different": {
+    "synonyms": [
+      "various"
+    ],
+    "category": "other",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "dirty": {
+    "synonyms": [
+      "messy"
+    ],
+    "category": "other",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "disagree": {
+    "synonyms": [
+      "oppose",
+      "object"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "doctor": {
+    "synonyms": [
+      "physician",
+      "nurse",
+      "hospital"
+    ],
+    "category": "health",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "drink": {
+    "synonyms": [
+      "thirsty",
+      "beverage",
+      "water"
+    ],
+    "category": "food",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "easy": {
+    "synonyms": [
+      "simple",
+      "basic"
+    ],
+    "category": "other",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "eat": {
+    "synonyms": [
+      "food",
+      "meal",
+      "hungry"
+    ],
+    "category": "food",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "email": {
+    "synonyms": [],
+    "category": "technology",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "embarrassed": {
+    "synonyms": [
+      "shame",
+      "ashamed"
+    ],
+    "category": "emotion",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "emergency": {
+    "synonyms": [
+      "urgent",
+      "crisis"
+    ],
+    "category": "health",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "excited": {
+    "synonyms": [
+      "enthusiastic",
+      "thrilled"
+    ],
+    "category": "emotion",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "excuse me": {
+    "synonyms": [
+      "pardon",
+      "sorry"
+    ],
+    "category": "greeting",
+    "fingerspelled": false,
+    "compound": true,
+    "common": true
+  },
+  "fast": {
+    "synonyms": [
+      "quick",
+      "speed",
+      "rapid"
+    ],
+    "category": "other",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "father": {
+    "synonyms": [
+      "dad",
+      "papa"
+    ],
+    "category": "family",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "find": {
+    "synonyms": [
+      "search",
+      "look for"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "fine": {
+    "synonyms": [
+      "okay",
+      "well"
+    ],
+    "category": "other",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "fingerspell": {
+    "synonyms": [
+      "spell out",
+      "manual alphabet"
+    ],
+    "category": "education",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "finish": {
+    "synonyms": [
+      "end",
+      "complete",
+      "done"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "five": {
+    "synonyms": [
+      "5"
+    ],
+    "category": "number",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "forget": {
+    "synonyms": [
+      "memory"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "four": {
+    "synonyms": [
+      "4"
+    ],
+    "category": "number",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "friend": {
+    "synonyms": [
+      "buddy",
+      "pal"
+    ],
+    "category": "person",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "frustrated": {
+    "synonyms": [
+      "annoyed",
+      "bothered"
+    ],
+    "category": "emotion",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "fun": {
+    "synonyms": [
+      "enjoy",
+      "entertainment",
+      "play"
+    ],
+    "category": "other",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "girl": {
+    "synonyms": [
+      "female",
+      "woman",
+      "lady"
+    ],
+    "category": "person",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "give": {
+    "synonyms": [
+      "donate",
+      "offer",
+      "provide"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "go": {
+    "synonyms": [
+      "leave",
+      "depart"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "good": {
+    "synonyms": [
+      "great",
+      "wonderful",
+      "excellent",
+      "nice",
+      "fine",
+      "positive"
+    ],
+    "category": "other",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "good afternoon": {
+    "synonyms": [],
+    "category": "greeting",
+    "fingerspelled": false,
+    "compound": true,
+    "common": true
+  },
+  "good evening": {
+    "synonyms": [],
+    "category": "greeting",
+    "fingerspelled": false,
+    "compound": true,
+    "common": true
+  },
+  "good luck": {
+    "synonyms": [],
+    "category": "greeting",
+    "fingerspelled": false,
+    "compound": true,
+    "common": true
+  },
+  "good morning": {
+    "synonyms": [],
+    "category": "greeting",
+    "fingerspelled": false,
+    "compound": true,
+    "common": true
+  },
+  "good night": {
+    "synonyms": [],
+    "category": "greeting",
+    "fingerspelled": false,
+    "compound": true,
+    "common": true
+  },
+  "goodbye": {
+    "synonyms": [
+      "bye",
+      "farewell"
+    ],
+    "category": "greeting",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "grade": {
+    "synonyms": [
+      "score",
+      "gpa"
+    ],
+    "category": "education",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "graduate": {
+    "synonyms": [
+      "diploma",
+      "degree"
+    ],
+    "category": "education",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "grandfather": {
+    "synonyms": [
+      "grandpa"
+    ],
+    "category": "family",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "grandmother": {
+    "synonyms": [
+      "grandma"
+    ],
+    "category": "family",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "happy": {
+    "synonyms": [
+      "glad",
+      "joyful",
+      "cheerful",
+      "pleased"
+    ],
+    "category": "emotion",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "hard": {
+    "synonyms": [
+      "difficult",
+      "tough",
+      "challenging"
+    ],
+    "category": "other",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "hate": {
+    "synonyms": [
+      "dislike",
+      "detest",
+      "despise"
+    ],
+    "category": "emotion",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "have": {
+    "synonyms": [
+      "own",
+      "possess",
+      "hold"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "he": {
+    "synonyms": [
+      "him",
+      "his"
+    ],
+    "category": "other",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "hello": {
+    "synonyms": [
+      "hi",
+      "greet",
+      "greeting"
+    ],
+    "category": "greeting",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "help": {
+    "synonyms": [
+      "assist",
+      "aid",
+      "support"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "here": {
+    "synonyms": [
+      "this place"
+    ],
+    "category": "place",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "home": {
+    "synonyms": [
+      "house",
+      "live"
+    ],
+    "category": "place",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "homework": {
+    "synonyms": [
+      "assignment"
+    ],
+    "category": "education",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "hospital": {
+    "synonyms": [
+      "clinic"
+    ],
+    "category": "health",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "hot": {
+    "synonyms": [
+      "warm",
+      "heat"
+    ],
+    "category": "other",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "hour": {
+    "synonyms": [],
+    "category": "time",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "how": {
+    "synonyms": [],
+    "category": "question",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "how are you": {
+    "synonyms": [],
+    "category": "greeting",
+    "fingerspelled": false,
+    "compound": true,
+    "common": true
+  },
+  "how long": {
+    "synonyms": [],
+    "category": "question",
+    "fingerspelled": false,
+    "compound": true,
+    "common": true
+  },
+  "how many": {
+    "synonyms": [],
+    "category": "question",
+    "fingerspelled": false,
+    "compound": true,
+    "common": true
+  },
+  "how much": {
+    "synonyms": [],
+    "category": "question",
+    "fingerspelled": false,
+    "compound": true,
+    "common": true
+  },
+  "how old": {
+    "synonyms": [],
+    "category": "question",
+    "fingerspelled": false,
+    "compound": true,
+    "common": true
+  },
+  "how old are you": {
+    "synonyms": [],
+    "category": "question",
+    "fingerspelled": false,
+    "compound": true,
+    "common": true
+  },
+  "hundred": {
+    "synonyms": [
+      "100"
+    ],
+    "category": "number",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "i": {
+    "synonyms": [
+      "me",
+      "myself"
+    ],
+    "category": "other",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "i don't know": {
+    "synonyms": [
+      "not sure",
+      "unsure"
+    ],
+    "category": "other",
+    "fingerspelled": false,
+    "compound": true,
+    "common": true
+  },
+  "i don't understand": {
+    "synonyms": [
+      "confused",
+      "lost"
+    ],
+    "category": "other",
+    "fingerspelled": false,
+    "compound": true,
+    "common": true
+  },
+  "i love you": {
+    "synonyms": [],
+    "category": "greeting",
+    "fingerspelled": false,
+    "compound": true,
+    "common": true
+  },
+  "i understand": {
+    "synonyms": [
+      "i see",
+      "got it"
+    ],
+    "category": "other",
+    "fingerspelled": false,
+    "compound": true,
+    "common": true
+  },
+  "i'm fine": {
+    "synonyms": [
+      "doing well",
+      "feeling good"
+    ],
+    "category": "greeting",
+    "fingerspelled": false,
+    "compound": true,
+    "common": true
+  },
+  "important": {
+    "synonyms": [
+      "significant",
+      "critical",
+      "major"
+    ],
+    "category": "other",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "improve": {
+    "synonyms": [
+      "better",
+      "progress"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "internet": {
+    "synonyms": [
+      "online",
+      "web",
+      "wifi"
+    ],
+    "category": "technology",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "interpreter": {
+    "synonyms": [
+      "translate",
+      "sign language"
+    ],
+    "category": "person",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "jealous": {
+    "synonyms": [
+      "envious"
+    ],
+    "category": "emotion",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "know": {
+    "synonyms": [
+      "knowledge",
+      "understand",
+      "aware"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "later": {
+    "synonyms": [
+      "future",
+      "after",
+      "afterward"
+    ],
+    "category": "time",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "learn": {
+    "synonyms": [
+      "study",
+      "practice",
+      "skill",
+      "education"
+    ],
+    "category": "education",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "library": {
+    "synonyms": [],
+    "category": "place",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "like": {
+    "synonyms": [
+      "enjoy",
+      "prefer",
+      "favorite"
+    ],
+    "category": "emotion",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "listen": {
+    "synonyms": [
+      "hear"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "lonely": {
+    "synonyms": [
+      "alone",
+      "isolated"
+    ],
+    "category": "emotion",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "look": {
+    "synonyms": [
+      "watch",
+      "see",
+      "observe"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "lose": {
+    "synonyms": [
+      "lost",
+      "missing"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "love": {
+    "synonyms": [
+      "adore",
+      "cherish"
+    ],
+    "category": "emotion",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "major": {
+    "synonyms": [
+      "subject",
+      "course"
+    ],
+    "category": "education",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "make": {
+    "synonyms": [
+      "create",
+      "build",
+      "produce"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "maybe": {
+    "synonyms": [
+      "perhaps",
+      "possibly",
+      "uncertain"
+    ],
+    "category": "other",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "medicine": {
+    "synonyms": [
+      "pill",
+      "drug",
+      "treatment"
+    ],
+    "category": "health",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "meet": {
+    "synonyms": [
+      "introduce",
+      "encounter"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "minute": {
+    "synonyms": [],
+    "category": "time",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "month": {
+    "synonyms": [],
+    "category": "time",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "morning": {
+    "synonyms": [
+      "a.m."
+    ],
+    "category": "time",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "mother": {
+    "synonyms": [
+      "mom",
+      "mama"
+    ],
+    "category": "family",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "move": {
+    "synonyms": [
+      "transfer",
+      "shift"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "my": {
+    "synonyms": [
+      "mine"
+    ],
+    "category": "other",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "name": {
+    "synonyms": [
+      "sign name",
+      "what your name"
+    ],
+    "category": "other",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "name sign": {
+    "synonyms": [],
+    "category": "other",
+    "fingerspelled": false,
+    "compound": true,
+    "common": true
+  },
+  "need": {
+    "synonyms": [
+      "require",
+      "must"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "never": {
+    "synonyms": [
+      "not ever"
+    ],
+    "category": "time",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "never mind": {
+    "synonyms": [
+      "forget it"
+    ],
+    "category": "other",
+    "fingerspelled": false,
+    "compound": true,
+    "common": true
+  },
+  "new": {
+    "synonyms": [
+      "modern",
+      "recent"
+    ],
+    "category": "time",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "nice": {
+    "synonyms": [
+      "pleasant",
+      "enjoyable"
+    ],
+    "category": "other",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "nice to meet you": {
+    "synonyms": [],
+    "category": "greeting",
+    "fingerspelled": false,
+    "compound": true,
+    "common": true
+  },
+  "night": {
+    "synonyms": [
+      "evening",
+      "dark"
+    ],
+    "category": "time",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "no": {
+    "synonyms": [
+      "nope",
+      "negative",
+      "wrong"
+    ],
+    "category": "other",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "now": {
+    "synonyms": [
+      "current",
+      "present",
+      "today"
+    ],
+    "category": "time",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "old": {
+    "synonyms": [
+      "ancient",
+      "elderly",
+      "age"
+    ],
+    "category": "time",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "one": {
+    "synonyms": [
+      "1",
+      "first"
+    ],
+    "category": "number",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "open": {
+    "synonyms": [],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "park": {
+    "synonyms": [],
+    "category": "place",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "person": {
+    "synonyms": [
+      "individual",
+      "human"
+    ],
+    "category": "person",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "phone": {
+    "synonyms": [
+      "smartphone",
+      "call",
+      "text",
+      "message"
+    ],
+    "category": "technology",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "plan": {
+    "synonyms": [
+      "schedule",
+      "organize",
+      "prepare"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "play": {
+    "synonyms": [
+      "game",
+      "sport",
+      "fun"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "please": {
+    "synonyms": [],
+    "category": "greeting",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "police": {
+    "synonyms": [
+      "cop",
+      "officer"
+    ],
+    "category": "person",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "practice": {
+    "synonyms": [
+      "rehearse",
+      "train"
+    ],
+    "category": "education",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "proud": {
+    "synonyms": [],
+    "category": "emotion",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "read": {
+    "synonyms": [
+      "book",
+      "story",
+      "text"
+    ],
+    "category": "education",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "remember": {
+    "synonyms": [
+      "recall",
+      "memorize"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "restaurant": {
+    "synonyms": [
+      "cafe"
+    ],
+    "category": "food",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "run": {
+    "synonyms": [
+      "jog",
+      "sprint"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "sad": {
+    "synonyms": [
+      "unhappy",
+      "sorrow",
+      "grief",
+      "depressed"
+    ],
+    "category": "emotion",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "same": {
+    "synonyms": [
+      "equal",
+      "alike",
+      "similar"
+    ],
+    "category": "other",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "school": {
+    "synonyms": [
+      "education",
+      "class",
+      "classroom"
+    ],
+    "category": "education",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "second": {
+    "synonyms": [],
+    "category": "time",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "see you later": {
+    "synonyms": [
+      "goodbye",
+      "later"
+    ],
+    "category": "greeting",
+    "fingerspelled": false,
+    "compound": true,
+    "common": true
+  },
+  "sell": {
+    "synonyms": [
+      "trade",
+      "exchange"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "share": {
+    "synonyms": [
+      "distribute",
+      "divide"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "she": {
+    "synonyms": [
+      "her"
+    ],
+    "category": "other",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "show": {
+    "synonyms": [
+      "demonstrate",
+      "display",
+      "present"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "sick": {
+    "synonyms": [
+      "ill",
+      "hurt",
+      "pain",
+      "injury",
+      "disease"
+    ],
+    "category": "health",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "sister": {
+    "synonyms": [],
+    "category": "family",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "sit": {
+    "synonyms": [
+      "chair",
+      "seat"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "sleep": {
+    "synonyms": [
+      "bed",
+      "rest",
+      "nap",
+      "tired"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "slow": {
+    "synonyms": [],
+    "category": "other",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "small": {
+    "synonyms": [
+      "little",
+      "tiny",
+      "miniature"
+    ],
+    "category": "other",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "sometimes": {
+    "synonyms": [
+      "occasionally"
+    ],
+    "category": "time",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "soon": {
+    "synonyms": [
+      "shortly"
+    ],
+    "category": "time",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "sorry": {
+    "synonyms": [
+      "apologize",
+      "apology",
+      "regret"
+    ],
+    "category": "greeting",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "stand": {
+    "synonyms": [
+      "up",
+      "rise"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "start": {
+    "synonyms": [
+      "begin",
+      "commence"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "stop": {
+    "synonyms": [
+      "quit",
+      "cease",
+      "end",
+      "finish",
+      "done"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "store": {
+    "synonyms": [
+      "shop",
+      "market"
+    ],
+    "category": "place",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "student": {
+    "synonyms": [
+      "pupil"
+    ],
+    "category": "education",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "surprised": {
+    "synonyms": [
+      "shocked",
+      "amazed",
+      "astonished"
+    ],
+    "category": "emotion",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "take": {
+    "synonyms": [
+      "grab",
+      "get",
+      "receive"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "talk": {
+    "synonyms": [
+      "speak",
+      "say",
+      "tell",
+      "communicate",
+      "discuss",
+      "conversation"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "teach": {
+    "synonyms": [
+      "instruct",
+      "explain",
+      "show"
+    ],
+    "category": "education",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "teacher": {
+    "synonyms": [
+      "instructor"
+    ],
+    "category": "education",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "ten": {
+    "synonyms": [
+      "10"
+    ],
+    "category": "number",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "test": {
+    "synonyms": [
+      "exam",
+      "quiz"
+    ],
+    "category": "education",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "thank you": {
+    "synonyms": [
+      "thanks",
+      "grateful",
+      "appreciation"
+    ],
+    "category": "greeting",
+    "fingerspelled": false,
+    "compound": true,
+    "common": true
+  },
+  "thank you very much": {
+    "synonyms": [],
+    "category": "greeting",
+    "fingerspelled": false,
+    "compound": true,
+    "common": true
+  },
+  "there": {
+    "synonyms": [
+      "that place"
+    ],
+    "category": "place",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "they": {
+    "synonyms": [
+      "them",
+      "their"
+    ],
+    "category": "other",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "think": {
+    "synonyms": [
+      "believe",
+      "consider",
+      "opinion"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "thousand": {
+    "synonyms": [
+      "1000"
+    ],
+    "category": "number",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "three": {
+    "synonyms": [
+      "3",
+      "third"
+    ],
+    "category": "number",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "tired": {
+    "synonyms": [
+      "exhausted",
+      "sleepy",
+      "fatigue"
+    ],
+    "category": "emotion",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "today": {
+    "synonyms": [],
+    "category": "time",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "tomorrow": {
+    "synonyms": [],
+    "category": "time",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "try": {
+    "synonyms": [
+      "attempt",
+      "effort"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "two": {
+    "synonyms": [
+      "2",
+      "second"
+    ],
+    "category": "number",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "ugly": {
+    "synonyms": [],
+    "category": "other",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "use": {
+    "synonyms": [
+      "apply",
+      "utilize"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "video": {
+    "synonyms": [
+      "movie",
+      "film",
+      "watch"
+    ],
+    "category": "technology",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "wait": {
+    "synonyms": [
+      "hold on",
+      "pause"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "walk": {
+    "synonyms": [
+      "step",
+      "march"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "want": {
+    "synonyms": [
+      "desire",
+      "wish",
+      "need"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "watch": {
+    "synonyms": [
+      "view",
+      "observe",
+      "television"
+    ],
+    "category": "action",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "we": {
+    "synonyms": [
+      "us",
+      "our"
+    ],
+    "category": "other",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "week": {
+    "synonyms": [],
+    "category": "time",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "welcome": {
+    "synonyms": [
+      "you're welcome"
+    ],
+    "category": "greeting",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "what": {
+    "synonyms": [],
+    "category": "question",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "what's up": {
+    "synonyms": [],
+    "category": "question",
+    "fingerspelled": false,
+    "compound": true,
+    "common": true
+  },
+  "what's wrong": {
+    "synonyms": [
+      "problem",
+      "issue",
+      "what happened"
+    ],
+    "category": "question",
+    "fingerspelled": false,
+    "compound": true,
+    "common": true
+  },
+  "what's your name": {
+    "synonyms": [],
+    "category": "question",
+    "fingerspelled": false,
+    "compound": true,
+    "common": true
+  },
+  "when": {
+    "synonyms": [],
+    "category": "question",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "where": {
+    "synonyms": [],
+    "category": "question",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "where are you from": {
+    "synonyms": [],
+    "category": "question",
+    "fingerspelled": false,
+    "compound": true,
+    "common": true
+  },
+  "which": {
+    "synonyms": [],
+    "category": "question",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "who": {
+    "synonyms": [],
+    "category": "question",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "why": {
+    "synonyms": [],
+    "category": "question",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "work": {
+    "synonyms": [
+      "job",
+      "office",
+      "labor",
+      "effort"
+    ],
+    "category": "work",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "worried": {
+    "synonyms": [
+      "anxious",
+      "nervous",
+      "concerned"
+    ],
+    "category": "emotion",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "write": {
+    "synonyms": [
+      "spell",
+      "type"
+    ],
+    "category": "education",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "year": {
+    "synonyms": [],
+    "category": "time",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "yes": {
+    "synonyms": [
+      "yeah",
+      "correct",
+      "right",
+      "affirmative"
+    ],
+    "category": "other",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "yesterday": {
+    "synonyms": [],
+    "category": "time",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "you": {
+    "synonyms": [
+      "your",
+      "yourself"
+    ],
+    "category": "other",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  },
+  "you're welcome": {
+    "synonyms": [
+      "no problem",
+      "of course"
+    ],
+    "category": "greeting",
+    "fingerspelled": false,
+    "compound": true,
+    "common": true
+  },
+  "your": {
+    "synonyms": [
+      "yours"
+    ],
+    "category": "other",
+    "fingerspelled": false,
+    "compound": false,
+    "common": true
+  }
+}
